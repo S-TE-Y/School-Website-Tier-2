@@ -1,0 +1,7 @@
+{
+  "name": "tier2-advanced-interactive-school-website",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Mwangaza Academy, a fictional static school website built with HTML, CSS and vanilla JavaScript.",
+  "license": "MIT"
+}

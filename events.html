@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Events | Mwangaza Academy</title>
+  <meta name="description" content="Upcoming and past events at Mwangaza Academy, including open days, sports fixtures, arts performances and parent meetings.">
+  <link rel="canonical" href="https://YOUR-USERNAME.github.io/Tier2-Advanced-Interactive-School-Website/events.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mwangaza Academy">
+  <meta property="og:title" content="Events at Mwangaza Academy">
+  <meta property="og:description" content="Find upcoming and past events at Mwangaza Academy.">
+  <meta property="og:url" content="https://YOUR-USERNAME.github.io/Tier2-Advanced-Interactive-School-Website/events.html">
+  <meta property="og:image" content="https://images.pexels.com/photos/8471913/pexels-photo-8471913.jpeg?auto=compress&cs=tinysrgb&h=650&w=940">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main" tabindex="-1">
+
+    <header class="page-hero">
+      <div class="page-hero__media"><img src="https://images.pexels.com/photos/8471913/pexels-photo-8471913.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Young students carrying out a science experiment with laboratory glassware" width="940" height="650"></div>
+      <div class="container page-hero__content">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <ol><li><a href="index.html">Home</a></li><li aria-current="page">Events</li></ol>
+        </nav>
+        <p class="eyebrow">Events</p>
+        <h1>Events and Important Dates</h1>
+        <p>Open days, fixtures, performances and parent meetings. Filter by timing or category to find what matters to you.</p>
+      </div>
+    </header>
+
+    <section class="section" aria-labelledby="events-list-title">
+      <div class="container" data-listing="events">
+        <div class="section-header">
+          <p class="eyebrow">Calendar</p>
+          <h2 id="events-list-title">Browse All Events</h2>
+        </div>
+
+        <div class="listing-toolbar">
+          <div class="listing-toolbar__row">
+            <div class="form-field listing-toolbar__search">
+              <label for="events-search">Search events</label>
+              <div class="listing-toolbar__input">
+                <input type="search" id="events-search" data-listing-search placeholder="Search by title, venue or keyword" autocomplete="off">
+                <button type="button" class="btn btn--ghost" data-listing-clear hidden>Clear</button>
+              </div>
+            </div>
+            <div class="form-field listing-toolbar__timing">
+              <label for="events-timing">Show</label>
+              <select id="events-timing" data-timing-filter>
+                <option value="all">All events</option>
+                <option value="upcoming">Upcoming</option>
+                <option value="past">Past</option>
+              </select>
+            </div>
+          </div>
+          <div class="chips" role="group" aria-label="Filter events by category">
+            <button type="button" class="chip" data-listing-filter="All" aria-pressed="true">All</button>
+            <button type="button" class="chip" data-listing-filter="Academic" aria-pressed="false">Academic</button>
+            <button type="button" class="chip" data-listing-filter="Sports" aria-pressed="false">Sports</button>
+            <button type="button" class="chip" data-listing-filter="Community" aria-pressed="false">Community</button>
+            <button type="button" class="chip" data-listing-filter="Meetings" aria-pressed="false">Meetings</button>
+          </div>
+        </div>
+
+        <p class="listing-status" data-listing-status aria-live="polite"></p>
+        <ul class="event-list" data-listing-list></ul>
+        <p class="empty-state" data-listing-empty hidden>No events match your filters. Try another keyword or show all events.</p>
+        <div class="load-more">
+          <button type="button" class="btn btn--outline" data-load-more>Load More</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="events-cta-title">
+      <div class="container">
+        <h2 id="events-cta-title">Planning to Visit Mwangaza?</h2>
+        <p>Let us know which event you would like to attend and we will share directions and what to bring.</p>
+        <div class="cta-band__actions">
+          <a class="btn btn--accent" href="contact.html#contact-form">Contact the Office</a>
+          <a class="btn btn--ghost-light" href="admissions.html">Book an Admissions Visit</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/icons.js" defer></script>
+  <script src="data/school.js" defer></script>
+  <script src="data/news.js" defer></script>
+  <script src="data/events.js" defer></script>
+  <script src="data/gallery.js" defer></script>
+  <script src="data/achievements.js" defer></script>
+  <script src="data/departments.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/layout.js" defer></script>
+  <script src="assets/js/navigation.js" defer></script>
+  <script src="assets/js/modal.js" defer></script>
+  <script src="assets/js/slider.js" defer></script>
+  <script src="assets/js/accordion.js" defer></script>
+  <script src="assets/js/departments.js" defer></script>
+  <script src="assets/js/achievements.js" defer></script>
+  <script src="assets/js/tabs.js" defer></script>
+  <script src="assets/js/search.js" defer></script>
+  <script src="assets/js/animations.js" defer></script>
+  <script src="assets/js/forms.js" defer></script>
+  <script src="assets/js/gallery.js" defer></script>
+  <script src="assets/js/listings.js" defer></script>
+</body>
+</html>

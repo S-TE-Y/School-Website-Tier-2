@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://YOUR-USERNAME.github.io/Tier2-Advanced-Interactive-School-Website/sitemap.xml

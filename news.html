@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>News | Mwangaza Academy</title>
+  <meta name="description" content="Latest news from Mwangaza Academy: academic milestones, sports results, community updates and school announcements.">
+  <link rel="canonical" href="https://YOUR-USERNAME.github.io/Tier2-Advanced-Interactive-School-Website/news.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mwangaza Academy">
+  <meta property="og:title" content="News at Mwangaza Academy">
+  <meta property="og:description" content="Academic, sports, community and school announcements from Mwangaza Academy.">
+  <meta property="og:url" content="https://YOUR-USERNAME.github.io/Tier2-Advanced-Interactive-School-Website/news.html">
+  <meta property="og:image" content="https://images.pexels.com/photos/9489770/pexels-photo-9489770.jpeg?auto=compress&cs=tinysrgb&h=650&w=940">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main" tabindex="-1">
+
+    <header class="page-hero">
+      <div class="page-hero__media"><img src="https://images.pexels.com/photos/9489770/pexels-photo-9489770.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Students talking together in a library with books and a spiral staircase" width="940" height="650"></div>
+      <div class="container page-hero__content">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <ol><li><a href="index.html">Home</a></li><li aria-current="page">News</li></ol>
+        </nav>
+        <p class="eyebrow">News</p>
+        <h1>News from Across Mwangaza</h1>
+        <p>Stories from our classrooms, fields and community, with the most recent updates first.</p>
+      </div>
+    </header>
+
+    <section class="section" aria-labelledby="news-list-title">
+      <div class="container" data-listing="news">
+        <div class="section-header">
+          <p class="eyebrow">All Stories</p>
+          <h2 id="news-list-title">Browse the Latest News</h2>
+        </div>
+
+        <div class="listing-toolbar">
+          <div class="form-field listing-toolbar__search">
+            <label for="news-search">Search news</label>
+            <div class="listing-toolbar__input">
+              <input type="search" id="news-search" data-listing-search placeholder="Search by title, topic or keyword" autocomplete="off">
+              <button type="button" class="btn btn--ghost" data-listing-clear hidden>Clear</button>
+            </div>
+          </div>
+          <div class="chips" role="group" aria-label="Filter news by category">
+            <button type="button" class="chip" data-listing-filter="All" aria-pressed="true">All</button>
+            <button type="button" class="chip" data-listing-filter="Academic" aria-pressed="false">Academic</button>
+            <button type="button" class="chip" data-listing-filter="Sports" aria-pressed="false">Sports</button>
+            <button type="button" class="chip" data-listing-filter="Community" aria-pressed="false">Community</button>
+            <button type="button" class="chip" data-listing-filter="Announcements" aria-pressed="false">Announcements</button>
+          </div>
+        </div>
+
+        <p class="listing-status" data-listing-status aria-live="polite"></p>
+        <ul class="grid grid--3 news-list" data-listing-list></ul>
+        <p class="empty-state" data-listing-empty hidden>No news matches your search. Try another keyword or clear the filters.</p>
+        <div class="load-more">
+          <button type="button" class="btn btn--outline" data-load-more>Load More</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="news-cta-title">
+      <div class="container">
+        <h2 id="news-cta-title">Want Updates in Your Inbox?</h2>
+        <p>Subscribe to our newsletter from the footer, or visit us to see what is happening on campus.</p>
+        <div class="cta-band__actions">
+          <a class="btn btn--accent" href="events.html">View Events</a>
+          <a class="btn btn--ghost-light" href="contact.html">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/icons.js" defer></script>
+  <script src="data/school.js" defer></script>
+  <script src="data/news.js" defer></script>
+  <script src="data/events.js" defer></script>
+  <script src="data/gallery.js" defer></script>
+  <script src="data/achievements.js" defer></script>
+  <script src="data/departments.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/layout.js" defer></script>
+  <script src="assets/js/navigation.js" defer></script>
+  <script src="assets/js/modal.js" defer></script>
+  <script src="assets/js/slider.js" defer></script>
+  <script src="assets/js/accordion.js" defer></script>
+  <script src="assets/js/departments.js" defer></script>
+  <script src="assets/js/achievements.js" defer></script>
+  <script src="assets/js/tabs.js" defer></script>
+  <script src="assets/js/search.js" defer></script>
+  <script src="assets/js/animations.js" defer></script>
+  <script src="assets/js/forms.js" defer></script>
+  <script src="assets/js/gallery.js" defer></script>
+  <script src="assets/js/listings.js" defer></script>
+</body>
+</html>
